@@ -429,6 +429,10 @@ First-person view (FPV) drones allow pilots to fly as if seated in the cockpit, 
 - [INAV](https://github.com/iNavFlight/inav#readme) - Fixed-wing and GPS waypoint missions.
 - [EmuFlight](https://github.com/emuflight/EmuFlight#readme) - Betaflight fork with alternative filters.
 
+**Radio Link Firmware**
+- [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS#readme) - Open-source RC radio link firmware for FPV drones.
+- [MurmurLRS](https://github.com/PotatoSpudowski/MurmurLRS#readme) - Encrypted ExpressLRS fork with Ascon-128 packet encryption and keyed frequency hopping.
+
 **Simulators** (Practice Before Flying!)
 - **Liftoff** ($20) - Most realistic physics.
 - **DRL Simulator** ($20) - Official racing league sim.
