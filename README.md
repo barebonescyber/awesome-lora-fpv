@@ -272,6 +272,7 @@ For permanent infrastructure nodes:
 - [DIY Solar-Powered Repeater](https://www.austinmesh.org/learn/diy-solar-repeater/) - Permanent mesh node construction.
 - [Outdoor Weatherproofing Guide](https://meshtastic.org/docs/hardware/weatherproofing/) - Protecting your nodes from elements.
 - [Optimal Repeater Placement](https://www.austinmesh.org/learn/optimal-placement/) - Siting strategies for maximum coverage.
+- [Fallback Atlas Mesh Hop and Solar Node Planner](https://fallbackatlas.com/mesh-hops/) - Estimates LoRa link margin and sizes batteries and solar panels for winter mesh nodes.
 
 **Advanced Configuration**
 - [Channel Configuration Guide](https://meshtastic.org/docs/configuration/radio/channels/) - Multi-channel setup.
